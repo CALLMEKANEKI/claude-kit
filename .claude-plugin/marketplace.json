@@ -1,0 +1,24 @@
+{
+  "name": "claude-kit",
+  "owner": {
+    "name": "K"
+  },
+  "description": "Skill dùng chung cho mọi dự án",
+  "plugins": [
+    {
+      "name": "kit-backend",
+      "source": "./plugins/kit-backend",
+      "description": "Skill cho backend: API, PostgreSQL, migration, review bảo mật"
+    },
+    {
+      "name": "kit-frontend",
+      "source": "./plugins/kit-frontend",
+      "description": "Skill cho frontend: đánh bóng trải nghiệm giao diện"
+    },
+    {
+      "name": "kit-game",
+      "source": "./plugins/kit-game",
+      "description": "Skill cho game: Godot 4 và GDScript"
+    }
+  ]
+}
