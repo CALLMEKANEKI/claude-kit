@@ -1,7 +1,13 @@
 # Đặc tả: [Tên dự án]
 
 ## Mục tiêu
-[...]
+[Làm gì, cho ai, giải quyết việc gì]
+
+## Tính năng chính
+- [...]
+
+## Ngoài phạm vi
+- [...]
 
 ## Task
 

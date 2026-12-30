@@ -7,7 +7,7 @@ metadata:
 
 <!-- Nguồn: github.com/affaan-m/ECC, commit b5aa19e (MIT). Đã chỉnh cho claude-kit. -->
 
-> Examples are TypeScript/Supabase. Apply the principle in the language and framework the repo already uses; do not add these libraries. Review and report first, change code only when asked.
+> Read `docs/SECURITY.md` first if it exists: it lists this project's roles, assets and accepted risks. Examples are TypeScript/Supabase. Apply the principle in the language and framework the repo already uses; do not add these libraries. Review and report first, change code only when asked.
 
 
 # Security Review Skill

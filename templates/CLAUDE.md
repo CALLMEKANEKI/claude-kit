@@ -2,7 +2,17 @@
 
 [Một câu: dự án làm gì, cho ai.]
 
-Đọc `docs/ARCHITECTURE.md` trước khi đổi cấu trúc. Yêu cầu và task nằm ở `docs/SPEC.md`.
+## Đọc trước khi làm
+
+[Xóa dòng của file không có trong dự án]
+
+- Nhận task: `docs/SPEC.md`
+- Đổi cấu trúc: `docs/ARCHITECTURE.md`
+- Đổi dữ liệu: `docs/DATABASE.md`
+- Đổi API: `docs/API.md`
+- Đăng nhập, phân quyền, upload: `docs/SECURITY.md`
+- Làm giao diện: `docs/DESIGN.md`
+- Triển khai: `docs/DEPLOYMENT.md`
 
 ## Lệnh
 

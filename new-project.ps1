@@ -1,9 +1,12 @@
 # Chay khi tao du an, va chay lai sau khi cai/go plugin de cap nhat wiki.
 # File da co thi giu nguyen, khong ghi de (tru .claude/WIKI.md).
 #   powershell -ExecutionPolicy Bypass -File .\new-project.ps1 -Path D:\projects\ten-du-an
-# Du an co database va API: them -Backend de co DATABASE.md, API.md
+# Them tuy loai du an (dung chung duoc):
+#   -Backend   DATABASE.md, API.md, SECURITY.md
+#   -Frontend  DESIGN.md
+#   -Deploy    DEPLOYMENT.md
 
-param([Parameter(Mandatory = $true)][string]$Path, [switch]$Backend)
+param([Parameter(Mandatory = $true)][string]$Path, [switch]$Backend, [switch]$Frontend, [switch]$Deploy)
 
 if (-not (Test-Path $Path -PathType Container)) {
     Write-Host "Khong tim thay thu muc: $Path" -ForegroundColor Red
@@ -16,7 +19,9 @@ foreach ($dir in 'docs', '.claude/rules') {
 }
 
 $files = @('CLAUDE.md', 'docs/ARCHITECTURE.md', 'docs/SPEC.md')
-if ($Backend) { $files += 'docs/DATABASE.md', 'docs/API.md' }
+if ($Backend) { $files += 'docs/DATABASE.md', 'docs/API.md', 'docs/SECURITY.md' }
+if ($Frontend) { $files += 'docs/DESIGN.md' }
+if ($Deploy) { $files += 'docs/DEPLOYMENT.md' }
 
 foreach ($file in $files) {
     $target = Join-Path $project $file

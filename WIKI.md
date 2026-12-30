@@ -31,13 +31,21 @@ Có sẵn ở mọi dự án: `kit-backend`, `mattpocock-skills`, `ponytail`, `d
 | Đọc hiểu repo lớn, lạ | understand-anything | `claude plugin install understand-anything --marketplace Egonex-AI/Understand-Anything --scope local` |
 | Cần logo | logo-design | `claude plugin install logo-design --marketplace kaankiziltug/logo-design-skill --scope local` |
 
+Tài liệu tạo bằng `new-project.ps1` (luôn có `CLAUDE.md`, `docs/ARCHITECTURE.md`, `docs/SPEC.md`):
+
+| Dự án có | Thêm tham số | Tạo thêm trong `docs/` |
+|---|---|---|
+| Database, API, đăng nhập | `-Backend` | `DATABASE.md`, `API.md`, `SECURITY.md` |
+| Giao diện | `-Frontend` | `DESIGN.md` |
+| Sắp triển khai | `-Deploy` | `DEPLOYMENT.md` |
+
 Prompt cho Claude chat (gửi kèm file này):
 
 ```text
 Đây là wiki bộ kit của tôi và mô tả dự án: [dán mô tả hoặc docs/SPEC.md].
 1. Chọn thứ cần cài thêm, tối đa 2, kèm lý do. Không cần thì nói không cần.
 2. Với từng giai đoạn của dự án, chỉ ra skill nào nên gọi.
-3. Đưa các lệnh cài để tôi chạy.
+3. Đưa các lệnh cài để tôi chạy, và tham số nên dùng cho new-project.ps1.
 4. Viết tối đa 3 dòng cho CLAUDE.md, chỉ khi có skill dễ bị bỏ sót hoặc trùng nhau.
 Chỉ dùng thứ có trong wiki. Thiếu gì thì ghi riêng, không tự bịa tên.
 ```
