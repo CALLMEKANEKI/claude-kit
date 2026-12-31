@@ -12,6 +12,7 @@
 - Đổi API: `docs/API.md`
 - Đăng nhập, phân quyền, upload: `docs/SECURITY.md`
 - Làm giao diện: `docs/DESIGN.md`
+- Làm model, cảnh, ánh sáng của game: `docs/ART-BIBLE.md`
 - Triển khai: `docs/DEPLOYMENT.md`
 
 ## Lệnh

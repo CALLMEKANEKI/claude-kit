@@ -18,7 +18,7 @@
     {
       "name": "kit-game",
       "source": "./plugins/kit-game",
-      "description": "Skill cho game: Godot 4 và GDScript"
+      "description": "Skill cho game: Godot 4, GDScript, game 3D phong cách PS1 dựng bằng Blender"
     }
   ]
 }

@@ -34,6 +34,7 @@ Thêm tùy loại dự án, dùng chung được:
 | `-Backend` | `docs/DATABASE.md`, `docs/API.md`, `docs/SECURITY.md` |
 | `-Frontend` | `docs/DESIGN.md` |
 | `-Deploy` | `docs/DEPLOYMENT.md` |
+| `-Game` | `docs/ART-BIBLE.md` (quy ước hình ảnh game) |
 
 Chỉ tạo file sẽ thật sự điền. File trống hoặc cũ làm Claude hiểu sai.
 
@@ -99,6 +100,8 @@ Danh sách plugin và công dụng: xem [WIKI.md](WIKI.md).
 ```powershell
 claude plugin install kit-game@claude-kit --scope local
 ```
+
+Dự án game có phong cách hình ảnh riêng thì chạy thêm `new-project.ps1` với `-Game`, rồi điền `docs/ART-BIBLE.md`. Các skill `ps1-modeling`, `ps1-scene-qa` đọc file này trước khi làm.
 
 ## Thêm skill tự viết
 

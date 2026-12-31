@@ -26,6 +26,7 @@ $plugins = @(
 
     # --- Game / video ---
     @{ Name = 'pixelfx';             State = 'skip'; Source = 'patch-gg/pixelfx' }
+    @{ Name = 'antialgorithm';       State = 'skip'; Source = 'mankidev/antialgorithm' }
     @{ Name = 'hyperframes';         State = 'skip'; Source = 'heygen-com/hyperframes' }
 )
 

@@ -5,8 +5,9 @@
 #   -Backend   DATABASE.md, API.md, SECURITY.md
 #   -Frontend  DESIGN.md
 #   -Deploy    DEPLOYMENT.md
+#   -Game      ART-BIBLE.md
 
-param([Parameter(Mandatory = $true)][string]$Path, [switch]$Backend, [switch]$Frontend, [switch]$Deploy)
+param([Parameter(Mandatory = $true)][string]$Path, [switch]$Backend, [switch]$Frontend, [switch]$Deploy, [switch]$Game)
 
 if (-not (Test-Path $Path -PathType Container)) {
     Write-Host "Khong tim thay thu muc: $Path" -ForegroundColor Red
@@ -22,6 +23,7 @@ $files = @('CLAUDE.md', 'docs/ARCHITECTURE.md', 'docs/SPEC.md')
 if ($Backend) { $files += 'docs/DATABASE.md', 'docs/API.md', 'docs/SECURITY.md' }
 if ($Frontend) { $files += 'docs/DESIGN.md' }
 if ($Deploy) { $files += 'docs/DEPLOYMENT.md' }
+if ($Game) { $files += 'docs/ART-BIBLE.md' }
 
 foreach ($file in $files) {
     $target = Join-Path $project $file
